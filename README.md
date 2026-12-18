@@ -23,13 +23,13 @@ English (Proficient) ·Hausa (Proficient)· Chinese / Mandarin (Beginner)
 ## Interests
 Drawing · Content Creation
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 - 🎓 Currently studying **Computer Science** (Class of `25CST1`)
 - 💻 Focused on **C programming**,**web design**,**python**,**java** **discrete mathematics**, and **computer networking** 
 - 🎨 Interested in **graphic design**, **visual art**, and minimalist branding
 - ♟️ Outside of code, you'll find me playing **chess** or **basketball**
 
-### 📫 Connect with Me
+## 📫 Connect with Me
 - **GitHub:** [@salihi01](https://github.com/salihi01)
 - **LinkedIn:** [Add your LinkedIn URL](#)
 - **Email:** [salihiabdulrazaq@gmail.com](#)
@@ -38,4 +38,4 @@ Drawing · Content Creation
 - **Africans Living Fully (ALF):** Graphic Designer — Designed flyers and promotional materials for the organization's rebranding, translating brand direction into clear, consistent visuals for print and digital use.
 - **Fainajs Express Ltd:** Junior Graphic Designer (Intern, from Sep 2026) — Supported the design team by producing graphic design work while working with briefs, feedback, and deadlines.
 
-### 📊 CV
+## 📊 CV
