@@ -31,7 +31,7 @@ Drawing · Content Creation
 
 ## 📫 Connect with Me
 - **GitHub:** [@salihi01](https://github.com/salihi01)
-- **LinkedIn:** [https://www.linkedin.com/in/abdulrazaq-salihi-204451351?utm_source=share_via&utm_content=profile&utm_medium=member_android](#)
+- **LinkedIn:** [- **LinkedIn:** [Abdulrazaq Salihi](https://www.linkedin.com/in/abdulrazaq-salihi-204451351/)](#)
 - **Email:** [salihiabdulrazaq@gmail.com](#)
 
 ## Experience
