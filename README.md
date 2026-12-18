@@ -39,3 +39,4 @@ Drawing · Content Creation
 - **Fainajs Express Ltd:** Junior Graphic Designer (Intern, from Sep 2026) — Supported the design team by producing graphic design work while working with briefs, feedback, and deadlines.
 
 ## 📊 CV
+Salihi_Abdulrazaq_CV.pdf
