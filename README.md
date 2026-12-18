@@ -1,9 +1,27 @@
-# Sals_profile
+# Salihi01
 My personal profile portfolio
 # Hi there, I'm Salihi Abdulrazaq 👋
 
-I'm a **Computer Science** student passionate about building practical solutions, understanding how systems work under the hood, and combining clean engineering with thoughtful design.
+**Junior Graphic Designer · Computer Science Student** Nanchang, Jiangxi, China
 
+I'm a creative and detail-oriented junior graphic designer and second-year Computer Science student at Jiangxi Institute of Technology with hands-on experience designing flyers for a brand relaunch and working as a design intern. I combine visual design skills with intermediate web design knowledge and a passion for content creation.
+
+## Skills
+
+- **Design:** Graphic Design, Flyer & Brand Design, Drawing & Illustration, Canva
+- **Technical:** HTML, CSS, Web Design (Intermediate), Java (Beginner), Python (Beginner)
+- **Creative:** Content Creation, Visual Storytelling
+- **Soft skills:** Creativity, Adaptability, Cross-Cultural Collaboration, Quick ## Education
+
+## Education
+
+- **Jiangxi Institute of Technology:** B.Sc. in Computer Science (2nd Year, In Progress)
+
+## Languages
+English (Proficient) ·Hausa (Proficient)· Chinese / Mandarin (Beginner)
+
+## Interests
+Drawing · Content Creation
 
 ### 👨‍💻 About Me
 - 🎓 Currently studying **Computer Science** (Class of `25CST1`)
@@ -11,18 +29,13 @@ I'm a **Computer Science** student passionate about building practical solutions
 - 🎨 Interested in **graphic design**, **visual art**, and minimalist branding
 - ♟️ Outside of code, you'll find me playing **chess** or **basketball**
 
-### 📂 Featured Projects
-- **[Project Name 1](#)** — *Brief one-line description of what it does and the tech used.*
-- **[Project Name 2](#)** — *Brief one-line description of what it does and the tech used.*
-- **Salihi Finds** — *Minimalist luxury branding and visual design concept.*
-
----
-
 ### 📫 Connect with Me
 - **GitHub:** [@salihi01](https://github.com/salihi01)
 - **LinkedIn:** [Add your LinkedIn URL](#)
 - **Email:** [salihiabdulrazaq@gmail.com](#)
 
----
+## Experience
+- **Africans Living Fully (ALF):** Graphic Designer — Designed flyers and promotional materials for the organization's rebranding, translating brand direction into clear, consistent visuals for print and digital use.
+- **Fainajs Express Ltd:** Junior Graphic Designer (Intern, from Sep 2026) — Supported the design team by producing graphic design work while working with briefs, feedback, and deadlines.
 
 ### 📊 CV
