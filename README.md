@@ -11,7 +11,7 @@ I'm a creative and detail-oriented junior graphic designer and second-year Compu
 - **Design:** Graphic Design, Flyer & Brand Design, Drawing & Illustration, Canva
 - **Technical:** HTML, CSS, Web Design (Intermediate), Java (Beginner), Python (Beginner)
 - **Creative:** Content Creation, Visual Storytelling
-- **Soft skills:** Creativity, Adaptability, Cross-Cultural Collaboration, Quick ## Education
+- **Soft skills:** Creativity, Adaptability, Cross-Cultural Collaboration, Quick Learner
 
 ## Education
 
