@@ -45,3 +45,6 @@ https://github.com/salihi01/resume.git
 
 ## Website
 https://github.com/salihi01/website.git
+## Projects
+
+- **[SneakerVerse](https://salihi01.github.io/website/Salihi's%20website/)** — A multi-page sneaker culture website featuring a dark mode toggle, image slideshow, gallery, and newsletter form built with HTML, CSS, and JavaScript. ([Source code](https://github.com/salihi01/website))
