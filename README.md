@@ -40,3 +40,5 @@ Drawing · Content Creation
 
 ## 📊 CV
 https://github.com/salihi01/resume.git
+- [English CV (PDF)](https://github.com/salihi01/resume/blob/main/Salihi_CV.pdf)
+- [Chinese CV / 中文简历 (PDF)](https://github.com/salihi01/resume/blob/main/Salihi_CV_Chinese.pdf)
